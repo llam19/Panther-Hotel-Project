@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Confirmation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h2>Reservation Confirmation</h2>
+
+    <p>Dear {{ name }},</p>
+
+    <p>
+        Thank you for choosing Panther Hotel. We are pleased to confirm your room reservation 
+        from {{ checkin }} to {{ checkout }} ({{ room_type }} room).
+    </p>
+
+    <p>We look forward to seeing you soon.</p>
+
+    <a href="/">
+        <button>Back to Home</button>
+    </a>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Panther Hotel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Welcome to the Panther Hotel</h1>
+
+    <img src="{{ url_for('static', filename='hotel.jpg') }}" width="400">
+
+    <br><br>
+
+    <a href="/reservation">
+        <button>Book Room</button>
+    </a>
+
+    <a href="/reservations">
+        <button>Manage</button>
+    </a>
+
+</body>
+</html>
